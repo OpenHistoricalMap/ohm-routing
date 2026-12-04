@@ -4,7 +4,7 @@ GraphHopper plugin to route over OpenHistoricalMap data by date. It stores `star
 
 Test page: https://routing.ohmstaging.org
 
-- `src/` the plugin: `OhmDate` (date conversion), `OhmDateParser` (encoded values), `OhmImportRegistry` (registers them in GraphHopper).
+- `src/` the plugin: `OhmDate` (date conversion), `OhmDateParser` (encoded values), `OhmFerrySpeedParser` (`ohm_ferry_speed` from the `duration` tag, per direction), `OhmImportRegistry` (registers them in GraphHopper).
 - `test/` checks `OhmDate` against the tiler conversion.
 
 The Docker image, profiles, update scripts and Kubernetes manifests live in [ohm-deploy](https://github.com/OpenHistoricalMap/ohm-deploy): `images/routing` and `ohm/templates/routing`. The image builds the plugin from this repo at a pinned commit.
